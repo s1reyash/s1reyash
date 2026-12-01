@@ -2,7 +2,7 @@
 
 # Shreeyassh 👋
 
-**Full-Stack Developer · AI/LLM Analyst**
+**Open Source Contributor · AI/LLM**
 
 I turn messy workflows into useful software. ⚡
 
@@ -12,7 +12,7 @@ I turn messy workflows into useful software. ⚡
 
 <br />
 
-React · Next.js · JavaScript · Python · MySQL
+TypeScript · Python · Go · React · Next.js · MySQL
 
 <sub>Building for real businesses. Exploring AI. Occasionally blundering a queen. ♟️</sub>
 
@@ -25,7 +25,8 @@ React · Next.js · JavaScript · Python · MySQL
 
 🏥 **Healthcare** — patient records, billing & role-based dashboards.  
 🎓 **Education** — admissions, approvals & student management.  
-⚙️ **Automation** — APIs, Google Sheets & everyday workflows.
+⚙️ **Automation** — APIs, Google Sheets & everyday workflows.  
+🌍 **Open Source** — bug fixes, tests & tooling across TypeScript, Python & Go.
 
 [🌐 See my portfolio →](https://s1reyash.vercel.app/)
 
@@ -34,10 +35,10 @@ React · Next.js · JavaScript · Python · MySQL
 <details>
 <summary><b>🧰 Behind the code</b> · tools & interests</summary>
 
-**Web:** React, Next.js, Tailwind CSS  
-**Data:** MySQL, SQL, REST APIs, Google Sheets API  
-**AI:** Python, LLM evaluation & prompt engineering  
-**Exploring:** Backend architecture, cloud & testing
+**Web:** TypeScript, React, Next.js, Tailwind CSS  
+**Backend & Data:** Python, Go, MySQL, REST APIs, Google Sheets API  
+**AI:** LLM evaluation & prompt engineering  
+**Exploring:** Open-source tooling, CLI automation & testing
 
 </details>
 
@@ -45,6 +46,7 @@ React · Next.js · JavaScript · Python · MySQL
 <summary><b>♟️ Pick your next move</b> · code, connect or chess</summary>
 
 - 🛠️ [Explore MaintainerKit](https://github.com/s1reyash/maintainerkit) — tools for repository maintainers.
+- 🌍 [Recent open-source PRs](https://github.com/pulls?q=author%3As1reyash+is%3Apr)
 - 💻 [Browse my repositories](https://github.com/s1reyash?tab=repositories)
 - 🤝 [Let's connect](https://www.linkedin.com/in/shreyash8421/)
 - ♟️ [Find me on Chess.com](https://www.chess.com/member/s1reyash)
